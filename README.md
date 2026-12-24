@@ -14,3 +14,7 @@ New Web Order was a design, web and QA studio founded by brothers [Burhan Pasha]
 Scammers have copied our website and are using our name. Any company offering services as New Web Order today has no connection to us.
 
 [Read the official closure and scam warning](https://www.newweborder.co/scam-warning)
+
+What we’re doing now
+
+We now run [Silverthread Labs](https://silverthreadlabs.com). For new projects, contact us [here](https://silverthreadlabs.com/contact) 
